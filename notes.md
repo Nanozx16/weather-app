@@ -16,3 +16,4 @@
 # Add 5-day forecast display
 # Add ASCII weather icons
 # Add color output with colorama
+# Add config file support
