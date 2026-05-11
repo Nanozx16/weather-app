@@ -39,3 +39,4 @@
 # Add unit tests for caching
 # Add unit tests for export
 # Add CI workflow
+# Add .gitignore
