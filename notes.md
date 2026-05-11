@@ -43,3 +43,4 @@
 # Add Makefile
 # Add Docker support
 # Add README badges
+# Improve error messages
