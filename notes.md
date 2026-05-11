@@ -14,3 +14,4 @@
 # Add multi-city support
 # Add forecast endpoint
 # Add 5-day forecast display
+# Add ASCII weather icons
