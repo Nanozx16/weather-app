@@ -5,3 +5,4 @@
 # Add wind speed display
 # Add feels-like temperature
 # Add weather description
+# Add sunrise and sunset times
