@@ -22,3 +22,4 @@
 # Add timeout handling
 # Add offline mode with cached data
 # Add JSON export
+# Add CSV export
