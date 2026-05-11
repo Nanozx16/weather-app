@@ -19,3 +19,4 @@
 # Add config file support
 # Add logging
 # Add retry logic on API failure
+# Add timeout handling
