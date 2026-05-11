@@ -2,3 +2,4 @@
 # Add error handling for invalid city
 # Add temperature display
 # Add humidity display
+# Add wind speed display
