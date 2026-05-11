@@ -36,3 +36,4 @@
 # Add country flag emoji
 # Add language support
 # Add unit tests for get_weather
+# Add unit tests for caching
