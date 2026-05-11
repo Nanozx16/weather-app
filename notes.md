@@ -28,3 +28,4 @@
 # Add search history
 # Add temperature graph (ASCII)
 # Add wind direction display
+# Add UV index display
