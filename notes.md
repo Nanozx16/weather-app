@@ -27,3 +27,4 @@
 # Add favorite cities list
 # Add search history
 # Add temperature graph (ASCII)
+# Add wind direction display
