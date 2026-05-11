@@ -41,3 +41,4 @@
 # Add CI workflow
 # Add .gitignore
 # Add Makefile
+# Add Docker support
