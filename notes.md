@@ -31,3 +31,4 @@
 # Add UV index display
 # Add air quality index
 # Add moon phase display
+# Add timezone display
