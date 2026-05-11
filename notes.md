@@ -18,3 +18,4 @@
 # Add color output with colorama
 # Add config file support
 # Add logging
+# Add retry logic on API failure
