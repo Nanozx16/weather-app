@@ -30,3 +30,4 @@
 # Add wind direction display
 # Add UV index display
 # Add air quality index
+# Add moon phase display
