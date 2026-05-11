@@ -25,3 +25,4 @@
 # Add CSV export
 # Add history tracking
 # Add favorite cities list
+# Add search history
