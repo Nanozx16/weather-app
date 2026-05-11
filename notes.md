@@ -4,3 +4,4 @@
 # Add humidity display
 # Add wind speed display
 # Add feels-like temperature
+# Add weather description
