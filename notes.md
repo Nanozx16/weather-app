@@ -42,3 +42,4 @@
 # Add .gitignore
 # Add Makefile
 # Add Docker support
+# Add README badges
