@@ -17,3 +17,4 @@
 # Add ASCII weather icons
 # Add color output with colorama
 # Add config file support
+# Add logging
