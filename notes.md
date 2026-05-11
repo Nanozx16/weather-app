@@ -12,3 +12,4 @@
 # Add caching layer
 # Add unit toggle (metric/imperial)
 # Add multi-city support
+# Add forecast endpoint
