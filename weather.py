@@ -1,8 +1,11 @@
-import requests
+import requests, os
+from dotenv import load_dotenv
+load_dotenv()
 
-API_KEY = "your_api_key"
+API_KEY = os.getenv("API_KEY")
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 def get_weather(city):
     r = requests.get(BASE_URL, params={"q": city, "appid": API_KEY, "units": "metric"})
+    r.raise_for_status()
     return r.json()
