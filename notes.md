@@ -38,3 +38,4 @@
 # Add unit tests for get_weather
 # Add unit tests for caching
 # Add unit tests for export
+# Add CI workflow
