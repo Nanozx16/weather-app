@@ -23,3 +23,4 @@
 # Add offline mode with cached data
 # Add JSON export
 # Add CSV export
+# Add history tracking
