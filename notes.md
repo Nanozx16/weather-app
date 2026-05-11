@@ -33,3 +33,4 @@
 # Add moon phase display
 # Add timezone display
 # Add local time display
+# Add country flag emoji
