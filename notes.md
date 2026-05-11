@@ -45,3 +45,4 @@
 # Add README badges
 # Improve error messages
 # Fix timezone bug
+# Fix encoding issue on Windows
