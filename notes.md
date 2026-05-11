@@ -26,3 +26,4 @@
 # Add history tracking
 # Add favorite cities list
 # Add search history
+# Add temperature graph (ASCII)
