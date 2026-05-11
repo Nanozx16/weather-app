@@ -34,3 +34,4 @@
 # Add timezone display
 # Add local time display
 # Add country flag emoji
+# Add language support
