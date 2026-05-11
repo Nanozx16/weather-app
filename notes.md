@@ -46,3 +46,4 @@
 # Improve error messages
 # Fix timezone bug
 # Fix encoding issue on Windows
+# Optimize API calls
