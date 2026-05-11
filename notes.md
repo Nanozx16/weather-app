@@ -11,3 +11,4 @@
 # Refactor get_weather into WeatherClient class
 # Add caching layer
 # Add unit toggle (metric/imperial)
+# Add multi-city support
