@@ -29,3 +29,4 @@
 # Add temperature graph (ASCII)
 # Add wind direction display
 # Add UV index display
+# Add air quality index
