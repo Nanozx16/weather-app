@@ -20,3 +20,4 @@
 # Add logging
 # Add retry logic on API failure
 # Add timeout handling
+# Add offline mode with cached data
