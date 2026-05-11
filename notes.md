@@ -8,3 +8,4 @@
 # Add sunrise and sunset times
 # Add pressure display
 # Add visibility display
+# Refactor get_weather into WeatherClient class
